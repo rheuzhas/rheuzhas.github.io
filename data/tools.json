@@ -1,0 +1,15 @@
+{
+  "own": [
+    {"key": "asdas", "path": "tools/asdas-calculator", "name": "ASDAS and BASDAI", "title": "ASDAS and BASDAI calculator", "seo": "ASDAS calculator (CRP and ESR) with BASDAI", "detail": "Disease activity in axial spondyloarthritis", "description": "Free ASDAS calculator for axial spondyloarthritis. Works out ASDAS-CRP, ASDAS-ESR and BASDAI, disease activity state and change from a previous score.", "about": "Axial spondyloarthritis", "alt": ["ASDAS-CRP calculator", "ASDAS-ESR calculator", "BASDAI calculator", "Ankylosing Spondylitis Disease Activity Score calculator"]},
+    {"key": "das28", "path": "tools/das28-calculator", "name": "DAS28", "title": "DAS28 calculator", "seo": "DAS28 calculator (CRP and ESR)", "detail": "Disease activity in rheumatoid arthritis", "description": "Free DAS28 calculator for rheumatoid arthritis. Works out DAS28-CRP and DAS28-ESR, disease activity category and change from a previous score.", "about": "Rheumatoid arthritis", "alt": ["DAS28-CRP calculator", "DAS28-ESR calculator"]},
+    {"key": "weight", "path": "tools/weight-calculator", "name": "Weight and BMI", "title": "Weight and BMI calculator", "seo": "BMI, ideal body weight and surface area calculator", "detail": "BMI, ideal and adjusted body weight, and body surface area", "description": "Free calculator for BMI, ideal body weight, adjusted body weight and body surface area, in metric or imperial units.", "about": "Body weight", "alt": ["BMI calculator", "Ideal body weight calculator", "Body surface area calculator"]}
+  ],
+  "other": {
+    "FRAX": ["https://frax.shef.ac.uk/FRAX/tool.aspx?country=1", "Fracture risk"],
+    "QRISK3": ["https://qrisk.org/index.php", "Cardiovascular risk"],
+    "HAQ-DI": ["https://rheumdas.com/HAQ_DI/", "Function and disability"],
+    "MMT8": ["https://rheumcalc.com/mmt8/", "Muscle strength in myositis"],
+    "GCA probability score": ["https://rheumcalc.com/gca-probability-score/", "Giant cell arteritis"],
+    "HScore": ["https://www.mdcalc.com/calc/10089/hscore-reactive-hemophagocytic-syndrome", "Haemophagocytic lymphohistiocytosis (HLH)"]
+  }
+}

@@ -1,0 +1,19 @@
+<form class="calc" id="das28" data-tool="das28">
+<div class="qs"><h2>Assessment</h2>
+<div class="pair"><label>Tender joints (0 to 28)<input id="tjc" type="number" min="0" max="28" step="1" inputmode="numeric"></label>
+<label>Swollen joints (0 to 28)<input id="sjc" type="number" min="0" max="28" step="1" inputmode="numeric"></label></div>
+<div class="pair"><label>Patient global (0 to 100 mm)<input id="pg100" type="number" min="0" max="100" step="any" inputmode="decimal"></label>
+<label>Previous DAS28 (optional)<input id="b-das" type="number" min="0" max="10" step="any" inputmode="decimal"></label></div>
+<div class="pair"><label>CRP (mg/L)<input id="crp" type="number" min="0" max="999" step="any" inputmode="decimal"></label>
+<label>ESR (mm/h)<input id="esr" type="number" min="1" max="999" step="any" inputmode="decimal"></label></div></div>
+<div class="side">{{result}}</div>
+</form>
+<section><h2>How to read the DAS28</h2>
+<table><thead><tr><th scope="col">DAS28</th><th scope="col">Disease activity</th></tr></thead><tbody>
+<tr><td>Below 2.6</td><td>Remission</td></tr><tr><td>2.6 to 3.2</td><td>Low</td></tr><tr><td>Above 3.2, up to 5.1</td><td>Moderate</td></tr><tr><td>Above 5.1</td><td>High</td></tr></tbody></table>
+<h2>Formulae</h2>
+<p>DAS28-CRP = 0.56 × √tender joints + 0.28 × √swollen joints + 0.014 × patient global + 0.36 × ln(CRP + 1) + 0.96</p>
+<p>DAS28-ESR = 0.56 × √tender joints + 0.28 × √swollen joints + 0.014 × patient global + 0.70 × ln(ESR)</p>
+<h2>Local pathway</h2>
+<ul><li><a href="https://gmmmg.nhs.uk/wp-content/uploads/2023/06/GMMMG-HCD-pathway-for-RA-v6.1-FINAL.pdf">Greater Manchester (GMMMG) high-cost drug pathway for RA (PDF)</a></li></ul>
+<h2>Sources</h2><ul><li>Prevoo ML, et al. 1995 (DAS28).</li><li>Fransen J, et al. 2003 (DAS28 using CRP).</li></ul></section>

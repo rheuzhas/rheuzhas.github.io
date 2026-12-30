@@ -1,0 +1,40 @@
+<form class="calc" id="asdas" data-tool="asdas">
+<div class="qs">
+<h2>Questions</h2><p>Score each from 0 (none) to 10 (very severe), over the past week.</p>
+{{scale:q1|1. Fatigue or tiredness}}
+{{scale:q2|2. Neck, back or hip pain}}
+{{scale:q3|3. Pain or swelling in other joints}}
+{{scale:q4|4. Discomfort from areas tender to touch or pressure}}
+{{scale:q5|5. Severity of morning stiffness}}
+{{scale:q6|6. Duration of morning stiffness|0 = none|5 = 1 hour|10 = 2 hours or more}}
+{{scale:pg|Patient global: how active was your spondyloarthritis?}}
+<label class="tick"><input type="checkbox" id="nopg"> Patient global not available. Use BASDAI instead.</label>
+</div>
+<div class="side">
+<h2>Blood tests</h2>
+<div class="pair"><label>CRP (mg/L)<input id="crp" type="number" min="0" max="999" step="any" inputmode="decimal"></label>
+<label>ESR (mm/h)<input id="esr" type="number" min="1" max="999" step="any" inputmode="decimal"></label></div>
+<p class="hint">CRP below 2 is calculated as 2.</p>
+<h2>Previous scores (optional)</h2>
+<div class="pair"><label>ASDAS<input id="b-asdas" type="number" min="0" max="10" step="any" inputmode="decimal"></label>
+<label>BASDAI<input id="b-basdai" type="number" min="0" max="10" step="any" inputmode="decimal"></label></div>
+{{result}}
+</div>
+</form>
+<section><h2>How to read the ASDAS</h2>
+<table><thead><tr><th scope="col">ASDAS</th><th scope="col">Disease activity</th></tr></thead><tbody>
+<tr><td>Below 1.3</td><td>Inactive</td></tr><tr><td>1.3 to below 2.1</td><td>Low</td></tr><tr><td>2.1 to 3.5</td><td>High</td></tr><tr><td>Above 3.5</td><td>Very high</td></tr></tbody></table>
+<p>A fall of 1.1 or more is a clinically important improvement. A fall of 2.0 or more is a major improvement.</p>
+<h2>Formulae</h2>
+<p>ASDAS-CRP = 0.12 × back pain + 0.06 × duration of morning stiffness + 0.11 × patient global + 0.07 × peripheral pain or swelling + 0.58 × ln(CRP + 1)</p>
+<p>ASDAS-ESR = 0.08 × back pain + 0.07 × duration of morning stiffness + 0.11 × patient global + 0.09 × peripheral pain or swelling + 0.29 × √ESR</p>
+<p>BASDAI = (Q1 + Q2 + Q3 + Q4 + the average of Q5 and Q6) ÷ 5</p>
+<h2>Guidelines</h2>
+<ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/40199504/">British Society for Rheumatology axial spondyloarthritis guideline, 2025</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/36270658/">ASAS-EULAR recommendations for axial spondyloarthritis, 2022</a></li>
+<li><a href="https://gmmmg.nhs.uk/wp-content/uploads/2023/06/GMMMG-HCD-pathway-for-AS-v1.2-FINAL.pdf">Greater Manchester (GMMMG) high-cost drug pathway for AS (PDF)</a></li></ul>
+<h2>Sources</h2>
+<ul><li>ASDAS formulae: Lukas C, et al. Ann Rheum Dis 2009;68:18–24, and van der Heijde D, et al. Ann Rheum Dis 2009;68:1811–8.</li>
+<li>Cut-offs for disease activity and improvement: Machado P, et al. Ann Rheum Dis 2011.</li>
+<li>CRP below 2 mg/L: <a href="https://estudogeral.sib.uc.pt/bitstream/10316/27651/1/How%20to%20calculate%20the%20ASDAS.pdf">How to calculate the ASDAS when CRP is below the limit of detection</a>.</li>
+<li>BASDAI in place of patient global: <a href="https://pubmed.ncbi.nlm.nih.gov/32572483/">Ortolan A, et al. Rheumatology 2021;60:638–48</a>. It was developed for research settings.</li></ul></section>

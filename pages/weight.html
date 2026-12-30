@@ -1,0 +1,13 @@
+<form class="calc" id="weight" data-tool="weight">
+<div class="qs"><h2>Height</h2><label>Centimetres<input id="cm" type="number" min="50" max="250" step="any" inputmode="decimal"></label>
+<div class="pair"><label>Feet<input id="ft" type="number" min="0" max="8" step="1" inputmode="numeric"></label><label>Inches<input id="in" type="number" min="0" max="11.9" step="any" inputmode="decimal"></label></div>
+<h2>Weight</h2><label>Kilograms<input id="kg" type="number" min="10" max="400" step="any" inputmode="decimal"></label>
+<div class="pair"><label>Stone<input id="st" type="number" min="0" max="60" step="1" inputmode="numeric"></label><label>Pounds<input id="lb" type="number" min="0" max="13.9" step="any" inputmode="decimal"></label></div></div>
+<div class="side">{{result}}</div>
+</form>
+<section><h2>Formulae</h2>
+<p>BMI = weight (kg) ÷ height (m)²</p>
+<p>Ideal body weight (Devine) = 50 kg for men or 45.5 kg for women, plus 2.3 kg for each inch over 5 feet. It is not shown for people under 5 feet.</p>
+<p>Adjusted body weight = ideal weight + 0.4 × (actual weight − ideal weight). It is shown only when actual weight is above ideal weight.</p>
+<p>Body surface area (Mosteller) = √(height in cm × weight in kg ÷ 3600)</p>
+<h2>Sources</h2><ul><li>Ideal body weight: Devine BJ. Drug Intell Clin Pharm 1974;8:650–5.</li><li>Body surface area: Mosteller formula.</li></ul></section>
