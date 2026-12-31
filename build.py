@@ -65,7 +65,7 @@ def item(p, short=False):
 
 def person():
     d = {"@type": "Person", "@id": f"{URL}/#person", "name": NAME, "alternateName": S["also_known_as"], "honorificPrefix": "Dr",
-      "url": f"{URL}/", "image": f"{URL}/{PHOTO}", "jobTitle": S["job_title"], "description": S["description"],
+      "url": f"{URL}/", "image": f"{URL}/{PHOTO}", "jobTitle": [S["job_title"]] + ([S["second_role"]] if S.get("second_role") else []), "description": S["description"],
       "worksFor": {"@type": "CollegeOrUniversity", "name": S["employer"]}, "alumniOf": {"@type": "CollegeOrUniversity", "name": S["studied_at"]},
       "memberOf": [{"@type": "Organization", "name": n} for n in S["member_of"]], "knowsAbout": S["search_topics"],
       "sameAs": list(S["profiles"].values()) + ([f"https://orcid.org/{S['orcid']}"] if S.get("orcid") else [])}
@@ -143,7 +143,7 @@ def call(c):
     t = f'<a href="{e(c["link"])}">{e(c["title"])}</a>' if c["link"] else f"<strong>{e(c['title'])}</strong>"
     return f"<li>{t}<p>{e(c['detail'])}</p></li>"
 page("", S["page_title"], S["description"], f'''<div class="id"><img src="{{{{rel}}}}{PHOTO}" width="220" height="275" alt="{DR}, consultant rheumatologist and epidemiologist at the {S["employer"]}">
-<div><h1>{DR}</h1><p>{S["job_title"]}<br>{S["employer"]}</p><p class="links">{links}</p></div></div>
+<div><h1>{DR}</h1><p>{S["job_title"]}<br>{S["employer"]}</p>{f'<p class="role">{e(S["second_role"])}</p>' if S.get("second_role") else ""}<p class="links">{links}</p></div></div>
 <section class="bio" aria-label="Biography">{"".join(f"<p>{e(b).replace('H-index', 'H&#8209;index')}</p>" for b in S["bio"])}</section>
 <section><h2>Highlights</h2>{high}<p style="margin-top:20px"><a href="page:publications">All publications</a></p></section>
 <section id="open-calls"><h2>Open calls</h2><ul class="list">{"".join(map(call, S["open_calls"]))}</ul></section>

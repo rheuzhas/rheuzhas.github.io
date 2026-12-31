@@ -39,7 +39,7 @@ button:hover{background:var(--ink);color:#fff}
 .site-foot nav{display:flex;flex-wrap:wrap;gap:4px 20px}
 .id{display:flex;gap:40px;align-items:center;padding-top:40px}
 .id img{width:220px;height:275px;object-fit:cover;flex:none;border-radius:4px}
-.id p{font-size:20px;line-height:1.4;margin:16px 0 0}.id .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:16px}
+.id p{font-size:20px;line-height:1.4;margin:16px 0 0}.id .role{margin-top:8px}.id .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:16px}
 .bio{margin-top:40px;font-size:19px;line-height:1.6}.bio p{max-width:44em}
 .lead{font-size:20px;line-height:1.5;margin:18px 0 0;max-width:38em}
 .list{list-style:none;padding:0;max-width:880px;margin:0}
