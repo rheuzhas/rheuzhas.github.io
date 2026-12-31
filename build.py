@@ -96,6 +96,8 @@ def page(path, title, desc, body, graph, script="", index=True):
 <meta property="og:image" content="{URL}/images/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>'''
+    if S.get("google_verification") and not path:
+        head += f'\n<meta name="google-site-verification" content="{e(S["google_verification"])}">'
     menu = "".join(f'<a href="{go(p)}"' + (' aria-current="page"' if path.split("/")[0] == p else "") + f">{t}</a>" for p, t in (("publications", "Publications"), ("tools", "Tools")))
     doc = f'''<!DOCTYPE html>
 <html lang="en-GB">

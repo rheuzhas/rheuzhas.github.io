@@ -2,10 +2,6 @@
 
 The site is at https://rheuzhas.github.io. Every change saved here republishes it, using **Settings > Pages > Source: GitHub Actions**.
 
-## Before you share it
-
-If you have an ORCID, put it in `data/site.json` after `"orcid":`.
-
 ## Edit it
 
 | To change | Edit |
