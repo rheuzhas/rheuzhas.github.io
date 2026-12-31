@@ -1,13 +1,6 @@
 # Website of Sizheng Steven Zhao
 
-## Put it online (free, about 10 minutes)
-
-1. On GitHub, create a **public** repository called `rheuzhas.github.io`, using your exact username. That becomes the web address.
-2. Choose **uploading an existing file**. Open this unzipped folder, select everything inside (including `.github`) and drag it in. Choose **Commit changes**.
-3. Go to **Settings > Pages** and set **Source** to **GitHub Actions**.
-4. Go to **Actions > Publish website > Run workflow**. The first automatic run may show as failed because it started before step 3. That is expected.
-
-Every later change you save on GitHub republishes the site.
+The site is at https://rheuzhas.github.io. Every change saved here republishes it, using **Settings > Pages > Source: GitHub Actions**.
 
 ## Before you share it
 
