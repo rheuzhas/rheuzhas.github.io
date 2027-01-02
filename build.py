@@ -19,6 +19,7 @@ with open(ROOT / "data/publications.csv", encoding="utf-8-sig", newline="") as f
     PUBS = [{k: (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f) if (r.get("title") or "").strip()]
 PREVIEW = bool(os.environ.get("PREVIEW"))
 TODAY = datetime.date.today()
+NOW = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")  # Google needs a time and time zone
 NAME, DR, PHOTO = S["name"], "Dr " + S["name"], "images/sizheng-steven-zhao.jpg"
 e = html.escape
 TOPICS = {"axspa": "Axial spondyloarthritis", "psa": "Psoriatic arthritis and psoriasis", "ra": "Rheumatoid arthritis",
@@ -150,7 +151,7 @@ page("", S["page_title"], S["description"], f'''<div class="id"><img src="{{{{re
 <section id="contact"><h2>Contact</h2><p>For collaborations, committees, commissioned articles, talks and supervision: {reach}</p></section>
 <p class="keywords"><strong>Keywords:</strong> {e(", ".join(S["keywords"]))}</p>''',
   [{"@type": "WebSite", "@id": f"{URL}/#website", "name": NAME, "url": f"{URL}/"},
-   {"@type": "ProfilePage", "url": f"{URL}/", "dateModified": TODAY.isoformat(), "mainEntity": person()}])
+   {"@type": "ProfilePage", "url": f"{URL}/", "dateModified": NOW, "mainEntity": person()}])
 
 # ---- Publications
 opts = "".join(f'<option value="{k}">{v}</option>' for k, v in TOPICS.items())
@@ -176,7 +177,7 @@ for t in T["own"]:
     page(t["path"], f"{t['seo']} | {NAME}", t["description"], f"<h1>{e(t['title'])}</h1>" + re.sub(r"\{\{scale:(.*?)\}\}", scale, body),
       [{"@type": "WebApplication", "name": t["title"], "alternateName": t["alt"], "url": f"{URL}/{t['path']}/", "description": t["description"],
         "applicationCategory": "HealthApplication", "operatingSystem": "Any", "isAccessibleForFree": True, "about": {"@type": "Thing", "name": t["about"]},
-        "author": {"@type": "Person", "@id": f"{URL}/#person", "name": NAME, "url": f"{URL}/"}, "dateModified": TODAY.isoformat()}], "tools.js")
+        "author": {"@type": "Person", "@id": f"{URL}/#person", "name": NAME, "url": f"{URL}/"}, "dateModified": NOW}], "tools.js")
 own = "".join(f'<li><a href="page:{t["path"]}">{e(t["name"])}</a><p>{e(t["detail"])}</p></li>' for t in T["own"])
 other = "".join(f'<li><a href="{e(u)}">{e(n)}</a><p>{e(d)}</p></li>' for n, (u, d) in T["other"].items())
 page("tools", f"Rheumatology calculators: ASDAS, BASDAI, DAS28 | {NAME}", "Free rheumatology calculators for clinic: ASDAS, BASDAI, DAS28, BMI and body surface area, with links to FRAX, QRISK3, HAQ-DI, MMT8 and HScore.",
